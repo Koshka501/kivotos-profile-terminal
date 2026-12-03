@@ -1,0 +1,95 @@
+---
+import { WEAPON_META } from '../../data/masterData';
+import studentsData from '../../data/students.json';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  renderHexacoComparisonChart,
+  renderWorldviewComparisonChart,
+} from '../../lib/radarSvg';
+import { calculateHexacoFactors } from '../../lib/scoring';
+import type { StudentProfile } from '../../lib/types';
+
+export function getStaticPaths() {
+  const students = studentsData as StudentProfile[];
+  return students.map((student) => ({
+    params: { id: student.id },
+    props: { student },
+  }));
+}
+
+interface Props {
+  student: StudentProfile;
+}
+
+const { student } = Astro.props;
+const hex = calculateHexacoFactors(student.scores);
+const weaponBadge = WEAPON_META[student.weapon]?.badge ?? student.weapon;
+
+const hexSvg = renderHexacoComparisonChart(
+  student.name,
+  hex,
+  '平均基準',
+  { H: 50, E: 50, X: 50, A: 50, C: 50, O: 50 },
+  '#94A3B8'
+);
+const vecSvg = renderWorldviewComparisonChart(
+  student.name,
+  student.scores,
+  '平均基準',
+  {
+    H1: 50, H2: 50, H3: 50, E1: 50, E2: 50, E3: 50,
+    X1: 50, X2: 50, X3: 50, A1: 50, A2: 50, A3: 50,
+    C1: 50, C2: 50, C3: 50, O1: 50, O2: 50, O3: 50,
+    W1: 50, W2: 50, W3: 50, W4: 50, W5: 50, W6: 50,
+  },
+  '#94A3B8'
+);
+
+const ogTitle = `類似生徒：${student.name}（${student.schoolName}） | S.C.H.A.L.E.`;
+const ogDescription = `${student.schoolName}・${student.club}所属「${student.name}」の行動プロファイル照合結果。あなたも全108問でHEX-6／VEC-6波形を診断しよう。`;
+---
+
+<BaseLayout
+  title={`照合結果：${student.name}`}
+  activeTab="diagnosis"
+  ogTitle={ogTitle}
+  ogDescription={ogDescription}
+  ogImage={`/ogp/students/${student.id}.png`}
+>
+  <section class="ba-card ba-card-cut">
+    <div class="section-badge"><span>SHARED RESULT // STUDENT PROFILE</span></div>
+    <div class="en-label" style="margin-bottom:0.25rem;">
+      {student.schoolName} ／ {student.club}
+    </div>
+    <h1 class="section-heading" style="margin-bottom:0.35rem;">
+      {student.name}
+      <span class="muted" style="font-family:var(--font-gothic); font-size:0.86rem;">
+        （{student.reading}）
+      </span>
+    </h1>
+
+    <div style="margin-bottom:0.85rem;">
+      <span class="pixel-tag">{weaponBadge}</span>
+      <span class="pixel-tag">{student.squadClass} / {student.role} / {student.position}</span>
+    </div>
+
+    <div class="info-box" style="margin-bottom:0.9rem;">
+      <div class="info-box-label">プロファイル概要</div>
+      <p style="margin:0.25rem 0 0;">{student.summary}</p>
+    </div>
+
+    <div class="radar-grid">
+      <Fragment set:html={hexSvg} />
+      <Fragment set:html={vecSvg} />
+    </div>
+
+    <div class="btn-row" style="margin-top:1.1rem;">
+      <a href="/" class="ba-btn ba-btn-primary">
+        <span>▶ 自分もS.C.H.A.L.E.で診断する（全108問）</span>
+      </a>
+      <a href="/squad" class="ba-btn ba-btn-outline">
+        <span>▶ 小隊照合（2名比較）をひらく</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

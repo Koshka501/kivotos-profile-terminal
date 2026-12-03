@@ -4,9 +4,24 @@ import '../styles/global.css';
 interface Props {
   title: string;
   activeTab: 'diagnosis' | 'squad' | 'disclaimer' | 'contact';
+  ogTitle?: string;
+  ogDescription?: string;
+  ogImage?: string;
 }
 
-const { title, activeTab } = Astro.props;
+const {
+  title,
+  activeTab,
+  ogTitle,
+  ogDescription = '全108問からHEX-6（基礎気質）とVEC-6（学園行動）を解析し、適性の高い小隊候補を算出する非公式行動プロファイル照合システム。',
+  ogImage = '/ogp/site.png',
+} = Astro.props;
+
+const fullTitle = `${title} | S.C.H.A.L.E. 生徒適性リンク・エミュレーター`;
+const resolvedOgTitle = ogTitle ?? fullTitle;
+const siteOrigin = Astro.site ?? new URL('https://schale-emulator.pages.dev');
+const canonicalUrl = new URL(Astro.url.pathname, siteOrigin).toString();
+const ogImageUrl = new URL(ogImage, siteOrigin).toString();
 ---
 
 <!doctype html>
@@ -14,17 +29,29 @@ const { title, activeTab } = Astro.props;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="S.C.H.A.L.E. 生徒適性リンク・エミュレーター（ゲーム開発部制作／ヴェリタス協力／シャーレ監修・ブルーアーカイブ非公式診断ソフト）"
-    />
+    <meta name="description" content={ogDescription} />
+
+    <!-- OGP / Twitter(X) Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="S.C.H.A.L.E. 生徒適性リンク・エミュレーター" />
+    <meta property="og:title" content={resolvedOgTitle} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={resolvedOgTitle} />
+    <meta name="twitter:description" content={ogDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@500;700&family=Silkscreen:wght@400;700&display=swap"
       rel="stylesheet"
     />
-    <title>{title} | S.C.H.A.L.E. 生徒適性リンク・エミュレーター</title>
+    <title>{fullTitle}</title>
   </head>
   <body>
     <div class="app-shell">

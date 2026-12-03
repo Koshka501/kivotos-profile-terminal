@@ -3,19 +3,21 @@
   "type": "module",
   "version": "0.1.0",
   "private": true,
-  "description": "キヴォトス広域合同演習 行動プロファイル適性照合端末（非公式ファンメイド診断サイト）",
+  "description": "S.C.H.A.L.E. 生徒適性リンク・エミュレーター（ブルーアーカイブ非公式診断サイト）",
   "scripts": {
     "gen:questions": "node scripts/tsv-to-questions.mjs",
+    "gen:ogp": "node scripts/generate-ogp.mjs",
     "test:logic": "node scripts/verify-logic.mjs",
     "dev": "astro dev",
-    "build": "npm run gen:questions && astro build",
+    "build": "npm run gen:questions && npm run gen:ogp && astro build",
     "preview": "astro preview",
-    "deploy": "npm run build && npx wrangler deploy"
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name=schale-emulator"
   },
   "dependencies": {
     "astro": "^5.7.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "typescript": "^5.8.0",
     "wrangler": "^4.14.0"
   }

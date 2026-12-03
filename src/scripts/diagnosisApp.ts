@@ -255,7 +255,7 @@ function showResult(result: DiagnosisResult): void {
   activeSimilarIdx = 0;
 
   const root = getEl('result-root');
-  const shareUrl = typeof window !== 'undefined' ? window.location.origin : '';
+  const shareUrl = typeof window !== 'undefined' ? `${window.location.origin}/result/${result.similarStudents[0].student.id}` : '';
   const snsText = buildSnsSummaryText(result);
   const xIntentUrl = buildXIntentUrl(snsText, shareUrl);
 
