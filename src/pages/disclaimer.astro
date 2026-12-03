@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="免責事項" activeTab="disclaimer">
+  <section class="ba-card ba-card-cut">
+    <div class="section-badge"><span>DISCLAIMER &amp; CREDITS</span></div>
+    <h1 class="section-heading">免責事項・心理尺度出典および制作方針</h1>
+
+    <div class="info-box" style="margin-bottom: 0.9rem;">
+      <div class="info-box-label">1. 非公式二次創作について</div>
+      <p style="margin: 0.35rem 0 0;">
+        本サイト（S.C.H.A.L.E. 生徒適性リンク・エミュレーター）は、『ブルーアーカイブ -Blue Archive-』（NEXON Games / Yostar）の世界観を題材とした個人制作の非公式ファンメイド診断ツールです。公式企業・団体および関係者様とは一切関係ありません。
+      </p>
+    </div>
+
+    <div class="info-box" style="margin-bottom: 0.9rem;">
+      <div class="info-box-label">2. 測定尺度（HEX-6 / VEC-6）の出典と創作要素について</div>
+      <p style="margin: 0.35rem 0 0;">
+        本ソフトで <strong>HEX-6（基礎気質プロファイル：18下位尺度・72問）</strong> として扱っている項目は、パブリックドメインとして公開されている <strong>International Personality Item Pool（IPIP）の IPIP-HEXACO / NEO 関連項目</strong> を参考に、学園生活の文脈へ独自翻訳・再構成したものです。また、<strong>VEC-6（学園行動プロファイル：W1〜W6・36問）</strong> および推奨学園・所属組織・武器・ポジション・生徒相性ロジックは、作品世界を楽しむための独自創作であり、医学的・臨床心理学的な診断や公式の適性検査ではありません。
+      </p>
+    </div>
+
+    <div class="info-box" style="margin-bottom: 0.9rem;">
+      <div class="info-box-label">3. 生成AIの補助利用について</div>
+      <p style="margin: 0.35rem 0 0;">
+        本サイトの設問文の推敲、UI実装、代表ダミー生徒プロファイル設計および検証コード作成の一部工程において、生成AIを補助ツールとして利用しています。最終的な設問選定・ロジック調整・世界観考証は制作者が確認・調整を行っています。
+      </p>
+    </div>
+
+    <div class="info-box">
+      <div class="info-box-label">4. プライバシーとローカル完結処理</div>
+      <p style="margin: 0.35rem 0 0;">
+        回答内容・算出スコア・識別コードの照合はすべてご利用のブラウザ内（クライアント側）で完結します。途中保存にはブラウザの <code>localStorage</code> のみを使用し、外部サーバーへの送信・収集は一切行いません。
+      </p>
+    </div>
+  </section>
+</BaseLayout>

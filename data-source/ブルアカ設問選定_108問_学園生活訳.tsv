@@ -1,0 +1,240 @@
+出典	信頼性	極性	原文	ラベル	担当尺度	世界観訳	採用可否	選定メモ
+HEXACO_PI	0.88	-1	Am easily annoyed.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.88	1	Am usually a patient person.	Patience	A1	普段から気が長く、クラスや部活で少し待たされても落ち着いて対応できる方だ。	採用	
+HEXACO_PI	0.88	1	Find that it takes a lot to make me feel angry at someone.	Patience	A1	誰かの言動に対して本気で腹を立てるまでには、かなりの時間がかかる。	採用	
+HEXACO_PI	0.88	-1	Get angry easily.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.88	-1	Get irritated easily.	Patience	A1	ちょっとした手違いや周りの騒がしさに、すぐイライラしてしまいがちだ。	採用	
+HEXACO_PI	0.88	-1	Get upset easily.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.88	-1	Lose my temper.	Patience	A1	感情が昂ぶると、ついカッとなって抑えが効かなくなることがある。	採用	
+HEXACO_PI	0.88	1	Rarely feel angry with people.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.88	1	Rarely get irritated.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.88	1	Seldom get mad.	Patience	A1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Accept people as they are.	Gentleness	A2	少しクセのあるクラスメイトでも、その人なりの個性としてありのまま受け入れられる。	採用	
+HEXACO_PI	0.81	-1	Am quick to judge others.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Become frustrated and angry with people when they don't live up to my expectations.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Criticize others' shortcomings.	Gentleness	A2	周りの人の欠点やちょっとした失敗が目につくと、つい厳しく指摘してしまう。	採用	
+HEXACO_PI	0.81	-1	Find fault with everything.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Have a good word for everyone.	Gentleness	A2	どんな相手に対しても、良いところを見つけて素直に褒められる。	採用	
+HEXACO_PI	0.81	-1	Have a sharp tongue.	Gentleness	A2	悪気はなくても、ついキツい言い方や棘のあるツッコミをしてしまうことがある。	採用	
+HEXACO_PI	0.81	1	Rarely complain.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Speak ill of others.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Take things as they come.	Gentleness	A2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	1	Adjust easily.	Flexibility	A3	クラス替えや部活の予定変更があっても、すぐに新しい環境に馴染める。	採用	
+HEXACO_PI	0.73	-1	Am annoyed by others' mistakes.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	1	Am good at taking advice.	Flexibility	A3	友達や先輩からのアドバイスは、自分の考えと違っても素直に取り入れられる。	採用	
+HEXACO_PI	0.73	-1	Am hard to convince.	Flexibility	A3	一度こうと決めた考えは、誰に説得されてもなかなか変えようとしない。	採用	
+HEXACO_PI	0.73	-1	Am hard to reason with.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	-1	Am hard to satisfy.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	-1	Can't stand being contradicted.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	-1	Get upset if others change the way that I have arranged things.	Flexibility	A3	自分が決めた部活の段取りや物の置き方を勝手に変えられると、気が済まない。	採用	
+HEXACO_PI	0.73	-1	React strongly to criticism.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.73	-1	When interacting with a group of people, am often bothered by at least one of them.	Flexibility	A3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	-1	Am not bothered by disorder.	Organization	C1	自分の机や部室が多少散らかっていても、あまり気にならない。	採用	
+HEXACO_PI	0.85	-1	Don't finish the things that I start.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	1	Get chores done right away.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	1	Keep things tidy.	Organization	C1	ロッカーや机の上、身の回りの持ち物はいつもきれいに整頓している。	採用	
+HEXACO_PI	0.85	-1	Leave a mess in my room.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	-1	Leave my belongings around.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	1	Like order.	Organization	C1	時間割やルールがきちんとしている、整った学校生活が好きだ。	採用	
+HEXACO_PI	0.85	1	Like to tidy up.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	-1	Often forget to put things back in their proper place.	Organization	C1	使った道具やプリントを元の場所へ戻し忘れることがよくある。	採用	
+HEXACO_PI	0.85	1	Want everything to be just right.	Organization	C1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Am exacting in my work.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Complete tasks successfully.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Do just enough work to get by.	Diligence	C2	テスト勉強や課題は、赤点を免れる最低限のラインで済ませがちだ。	採用	
+HEXACO_PI	0.81	-1	Do too little work.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Get started quickly on doing a job.	Diligence	C2	頼まれた当番や委員会の仕事には、後回しにせずすぐに取りかかる方だ。	採用	
+HEXACO_PI	0.81	-1	Hang around doing nothing.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Push myself very hard to succeed.	Diligence	C2	目標を達成するためなら、放課後や休みを削ってでも自分を追い込んで努力する。	採用	
+HEXACO_PI	0.81	-1	Quickly lose interest in the tasks I start.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Stop when work becomes too difficult.	Diligence	C2	勉強や部活の課題が思ったより難しいと分かると、途中で投げ出してしまいがちだ。	採用	
+HEXACO_PI	0.81	1	Work hard.	Diligence	C2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	-1	Act impulsively when something is bothering me.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	1	Avoid mistakes.	Prudence	C3	うっかりミスをしないよう、提出物や持ち物の確認を念入りに行う方だ。	採用	
+HEXACO_PI	0.8	1	Do things according to a plan.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	-1	Do things without thinking of the consequences.	Prudence	C3	後でどうなるかをあまり考えず、その場の思いつきで行動してしまうことがある。	採用	
+HEXACO_PI	0.8	-1	Don't know why I do some of the things I do.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	-1	Jump into things without thinking.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	-1	Make a fool of myself.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	-1	Make careless mistakes.	Prudence	C3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.8	1	Make plans and stick to them.	Prudence	C3	テスト勉強や行事の準備はあらかじめ計画を立て、その通りに進める方だ。	採用	
+HEXACO_PI	0.8	-1	Make rash decisions.	Prudence	C3	よく調べたり考えたりする前に、早合点で決めてしまうことが多い。	採用	
+HEXACO_PI	0.84	1	Am a physical coward.	Fearfulness	E1		不採用	自虐表現が強く回答が偏るため除外
+HEXACO_PI	0.84	-1	Am willing to take risks.	Fearfulness	E1		不採用	W5(勇気)と概念重複のため除外
+HEXACO_PI	0.84	1	Begin to panic when there is danger.	Fearfulness	E1	急に危ない目に遭ったり大きな騒ぎが起きたりすると、慌ててパニックになってしまう。	採用	
+HEXACO_PI	0.84	-1	Face danger confidently.	Fearfulness	E1	危ない場面やピンチに陥っても、怖気づかず堂々と立ち向かえる。	採用	
+HEXACO_PI	0.84	-1	Like to do frightening things.	Fearfulness	E1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Love dangerous situations.	Fearfulness	E1	ハラハラするようなスリル満点の騒動に巻き込まれると、むしろワクワクする方だ。	採用	
+HEXACO_PI	0.84	1	Tremble in dangerous situations.	Fearfulness	E1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Would be good at rescuing people from a burning building.	Fearfulness	E1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	1	Would fear walking in a high-crime part of a city.	Fearfulness	E1	暗くて治安の悪い裏通りや、物騒な噂のある場所を歩くのはとても怖い。	採用	
+HEXACO_PI	0.84	1	Would never go riding down a stretch of rapids in a canoe.	Fearfulness	E1		不採用	カヌー表現が状況限定的なため除外
+HEXACO_PI	0.85	-1	Am not easily disturbed by events.	Anxiety	E2	予想外のハプニングが起きても、めったに動揺することはない。	採用	
+HEXACO_PI	0.85	1	Get upset by unpleasant thoughts that come into my mind.	Anxiety	E2	嫌なことや気がかりなことが頭に浮かぶと、気持ちが落ち着かなくなってしまう。	採用	
+HEXACO_PI	0.85	-1	Remain calm under pressure.	Anxiety	E2	テスト本番や大勢の前などプレッシャーのかかる場面でも、冷静でいられる。	採用	
+HEXACO_PI	0.79	1	Am deeply moved by others' misfortunes.	Sentimentality	E3	誰かが辛い思いや悲しい境遇にあると知ると、深く心を痛めて放っておけない。	採用	
+HEXACO_PI	0.79	-1	Am seldom bothered by the apparent suffering of strangers.	Sentimentality	E3	よく知らない人が困っていたり悩んでいたりしても、あまり感情を揺さぶられない。	採用	
+HEXACO_PI	0.79	1	Am sensitive to the needs of others.	Sentimentality	E3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.79	1	Feel others' emotions.	Sentimentality	E3	そばにいる友達の嬉しさや悲しみが、自分のことのように伝わってくる。	採用	
+HEXACO_PI	0.79	1	Immediately feel sad when hearing of an unhappy event.	Sentimentality	E3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.79	-1	Rarely cry during sad movies.	Sentimentality	E3	悲しい映画やストーリーを観ても、涙ぐむことはほとんどない。	採用	
+HEXACO_PI	0.79	-1	Seldom feel weepy while reading the sad part of a story.	Sentimentality	E3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.79	-1	Seldom get emotional.	Sentimentality	E3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Act like different people in different situations.	Sincerity	H1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Don't pretend to be more than I am.	Sincerity	H1	自分を実力以上によく見せようと、見栄を張ったり取り繕ったりはしない。	採用	H1唯一の順転項目
+HEXACO_PI	0.81	-1	Find it necessary to please the people who have power.	Sincerity	H1	生徒会や先輩など発言力のある人には、うまく気に入られるよう振る舞う必要があると思う。	採用	
+HEXACO_PI	0.81	-1	Let people push me around to help them feel important.	Sincerity	H1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Play a role in order to impress people.	Sincerity	H1	周りからの印象を良くするため、本来の自分とは違うキャラを演じることがある。	採用	
+HEXACO_PI	0.81	-1	Pretend to be concerned for others.	Sincerity	H1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Put on a show to impress people.	Sincerity	H1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Switch my loyalties when I feel like it.	Sincerity	H1		不採用	W4(連帯)と概念重複のため除外
+HEXACO_PI	0.81	-1	Tell other people what they want to hear so that they will do what I want them to do.	Sincerity	H1	相手を思い通りに動かすため、相手が喜びそうな言葉を選んでうまく誘導することがある。	採用	
+HEXACO_PI	0.81	-1	Use flattery to get ahead.	Sincerity	H1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.77	-1	Admire a really clever scam.	Equity/Fairness	H2	鮮やかで巧妙な騙しの手口やズル賢いやり方を見聞きすると、つい感心してしまう。	採用	
+HEXACO_PI	0.77	-1	Cheat on people who have trusted me.	Equity/Fairness	H2		不採用	社会的望ましさバイアスが強いため除外
+HEXACO_PI	0.77	-1	Cheat to get ahead.	Equity/Fairness	H2		不採用	W1(170)と重複・反抗寄りのため除外
+HEXACO_PI	0.77	1	Return extra change when a cashier makes a mistake.	Equity/Fairness	H2	購買やカフェでお釣りを多くもらってしまったら、気づいた時点で必ず返しに行く。	採用	
+HEXACO_PI	0.77	-1	Steal things.	Equity/Fairness	H2		不採用	社会的望ましさバイアスが強いため除外
+HEXACO_PI	0.77	1	Try to follow the rules.	Equity/Fairness	H2		不採用	W1(176)と重複（W1側で採用）
+HEXACO_PI	0.77	1	Would feel very badly for a long time if I were to steal from someone.	Equity/Fairness	H2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.77	1	Would never cheat on my taxes.	Equity/Fairness	H2		不採用	W1(178)と重複・納税表現が生徒設定に不向き
+HEXACO_PI	0.77	1	Would never take things that aren't mine.	Equity/Fairness	H2	どんな理由があっても、他人の持ち物を無断で自分のものにしたりはしない。	採用	
+HEXACO_PI	0.77	-1	Would not regret my behavior if I were to take advantage of someone impulsively.	Equity/Fairness	H2	その場の勢いで誰かを利用したり出し抜いたりしても、あまり後ろめたさは感じない。	採用	
+HEXACO_PI	0.81	1	Am just an ordinary person.	Modesty/Humility	H3	自分は特別な存在ではなく、学園のどこにでもいるごく普通の生徒だと思う。	採用	
+HEXACO_PI	0.81	-1	Am likely to show off if I get the chance.	Modesty/Humility	H3	機会があれば、自分の得意なことや成果を周りに自慢したくなる方だ。	採用	
+HEXACO_PI	0.81	-1	Am more capable than most others.	Modesty/Humility	H3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Believe that I am better than others.	Modesty/Humility	H3	心の中では、自分は周りのみんなより一段優れた存在だと思っている。	採用	
+HEXACO_PI	0.81	-1	Boast about my virtues.	Modesty/Humility	H3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Consider myself an average person.	Modesty/Humility	H3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	1	Don't think that I'm better than other people.	Modesty/Humility	H3	自分が周りの誰かより特別に優れているとか、格上だとは思わない。	採用	
+HEXACO_PI	0.81	-1	Like to attract attention.	Modesty/Humility	H3		不採用	X1(表出性)と概念重複のため除外
+HEXACO_PI	0.81	1	See myself as an average person.	Modesty/Humility	H3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.81	-1	Would like to have more power than other people.	Modesty/Humility	H3		不採用	W6(統率)と概念重複のため除外
+HEXACO_PI	0.83	-1	Do not enjoy watching dance performances.	Aesthetic Appreciation/Artistic Interests	O1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.83	-1	Do not like art.	Aesthetic Appreciation/Artistic Interests	O1	美術館の作品や絵画・イラストなどのアートには、あまり関心が湧かない。	採用	
+HEXACO_PI	0.83	-1	Do not like concerts.	Aesthetic Appreciation/Artistic Interests	O1	演奏会やライブなどで音楽をじっくり鑑賞するのは、あまり好きではない。	採用	
+HEXACO_PI	0.83	1	"Enjoy feeling ""close to the earth."""	Aesthetic Appreciation/Artistic Interests	O1	公園の木々や空、自然の空気を身近に感じながら過ごす時間が好きだ。	採用	
+HEXACO_PI	0.83	1	Have read the great literary classics.	Aesthetic Appreciation/Artistic Interests	O1	図書室にあるような古典文学や時代を超えた名作に親しんできた。	採用	
+HEXACO_PI	0.78	1	Am interested in science.	Inquisitiveness	O2	科学やテクノロジー、物事の仕組みを調べることに強い関心がある。	採用	
+HEXACO_PI	0.78	-1	Avoid difficult reading material.	Inquisitiveness	O2	難しい専門書や文字ばかりの資料を読むのは、できれば避けたい。	採用	
+HEXACO_PI	0.78	-1	Don't bother worrying about political and social problems.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	-1	Don't know much about history.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	1	Enjoy intellectual games.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	1	Find political discussions interesting.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	1	Have a rich vocabulary.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	1	Love to read challenging material.	Inquisitiveness	O2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.78	-1	Will not probe deeply into a subject.	Inquisitiveness	O2	少し気になったことでも、細かいところまで深く調べようとは思わない。	採用	
+HEXACO_PI	0.78	1	Would love to explore strange places.	Inquisitiveness	O2	まだ誰も行ったことがない不思議な場所や、未知のスポットを探検してみたい。	採用	
+HEXACO_PI	0.84	1	Am considered to be kind of eccentric.	Unconventionality	O3	周りからは「ちょっと変わった個性的な子」だと思われている。	採用	
+HEXACO_PI	0.84	1	Do things that others find strange.	Unconventionality	O3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Enjoy being thought of as a normal mainstream person.	Unconventionality	O3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	1	Know that my ideas sometimes surprise people.	Unconventionality	O3	自分の独特な発想や感性で、友達やクラスメイトを驚かせることがよくある。	採用	
+HEXACO_PI	0.84	-1	Like to be thought of as a normal kind of person.	Unconventionality	O3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Like to be viewed as proper and conventional.	Unconventionality	O3	周りからは礼儀正しくて、常識的な優等生として見られたい。	採用	
+HEXACO_PI	0.84	1	Rebel against authority.	Unconventionality	O3		不採用	W1(反抗)と概念重複のため除外
+HEXACO_PI	0.84	1	Swim against the current.	Unconventionality	O3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Try to avoid complex people.	Unconventionality	O3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Would hate to be considered odd or strange.	Unconventionality	O3	友達や周りから「変な人」「浮いている」と思われるのは絶対に避けたい。	採用	
+HEXACO_PI	0.84	1	Am never at a loss for words.	Expressiveness	X1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	1	Am the life of the party.	Expressiveness	X1	クラスや部活の集まりでは、その場を盛り上げるムードメーカーになりやすい。	採用	
+HEXACO_PI	0.84	-1	Bottle up my feelings.	Expressiveness	X1	モヤモヤや不満があっても、表に出さず心の中に溜め込みやすい。	採用	
+HEXACO_PI	0.84	-1	Don't like to draw attention to myself.	Expressiveness	X1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Don't talk a lot.	Expressiveness	X1	必要なとき以外はあまり自分から話さず、静かに過ごしていることが多い。	採用	
+HEXACO_PI	0.84	1	Have an intense, boisterous laugh.	Expressiveness	X1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Say little.	Expressiveness	X1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	-1	Speak softly.	Expressiveness	X1		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.84	1	Talk a lot.	Expressiveness	X1	普段からよくおしゃべりをする方で、思ったことをどんどん口にする。	採用	
+HEXACO_PI	0.84	1	Tell people about it when I'm irritated.	Expressiveness	X1		不採用	A1(忍耐)と概念重複のため除外
+HEXACO_PI	0.85	-1	Am hard to get to know.	Sociability	X2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	1	Enjoy being part of a group.	Sociability	X2		不採用	W4(210)と重複・X2は対人交流へ特化
+HEXACO_PI	0.85	-1	Keep others at a distance.	Sociability	X2	普段接する相手とも、どこか一定の距離を置いて付き合う方だ。	採用	
+HEXACO_PI	0.85	1	Love to chat.	Sociability	X2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	1	Make friends easily.	Sociability	X2	初対面の人や他校の生徒とも、すぐに打ち解けて友達になれる。	採用	
+HEXACO_PI	0.85	-1	Rarely enjoy being with people.	Sociability	X2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.85	-1	Seem to derive less enjoyment from interacting with people than others do.	Sociability	X2	みんなとワイワイ交流していても、周りの人ほど楽しいとは感じにくい。	採用	
+HEXACO_PI	0.85	1	Usually like to spend my free time with people.	Sociability	X2	放課後や休日は、一人で過ごすより誰かと一緒に遊ぶ方が好きだ。	採用	
+HEXACO_PI	0.85	-1	Would not enjoy a job that involves a lot of social interaction.	Sociability	X2		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Am usually active and full of energy.	Liveliness	X3	普段からフットワークが軽く、いつも元気とエネルギーにあふれている。	採用	
+HEXACO_PI	0.82	1	Feel healthy and vibrant most of the time.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Feel that I have a lot of inner strength.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Have a lot of fun.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Have great stamina.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Laugh a lot.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	1	Maintain high energy throughout the day.	Liveliness	X3		不採用	極性バランス・類似表現整理により除外
+HEXACO_PI	0.82	-1	Often feel blue.	Liveliness	X3	これといった理由がなくても、気分が落ち込んで憂鬱になることがよくある。	採用	
+HEXACO_PI	0.82	1	Smile a lot.	Liveliness	X3	毎日の学園生活の中で自然と笑顔になることが多く、明るく過ごしている。	採用	
+HEXACO_PI	0.82	-1	Tire out quickly.	Liveliness	X3	少し動き回ったり人と話したりすると、すぐに電池が切れたように疲れてしまう。	採用	
+NEO	0.83	-1	Adapt easily to new situations.	Anxiety	E2		不採用	A3(20:順応)と概念重複のため除外
+NEO	0.83	1	Fear for the worst.	Anxiety	E2	まだ何も起きていないうちから、つい最悪の展開を想像して不安になってしまう。	採用	
+NEO	0.83	1	Get caught up in my problems.	Anxiety	E2		不採用	極性バランス・類似表現整理により除外
+NEO	0.84	1	Love flowers.	Aesthetic Appreciation/Artistic Interests	O1		不採用	極性バランス・類似表現整理により除外
+TCI	0.8	1	Break rules.	Rebelliousness	W1	納得のいかない校則や部活の決まりごとは、構わず破ってしまうことがある。	採用	
+TCI	0.8	1	Cheat to get ahead.	Rebelliousness	W1		不採用	H2(93)と重複・公正さ寄りのため除外
+TCI	0.8	1	Enjoy crude jokes.	Rebelliousness	W1		不採用	下品な冗談は反権威の本質から外れるため除外
+TCI	0.8	1	Know how to get around the rules.	Rebelliousness	W1	校則やルールの穴を見つけて、うまくすり抜けるやり方を心得ている。	採用	
+TCI	0.8	1	Resist authority.	Rebelliousness	W1	生徒会や風紀委員から頭ごなしに押さえつけられると、つい反発したくなる。	採用	
+TCI	0.8	-1	Respect authority.	Rebelliousness	W1	生徒会や先輩、風紀委員など立場のある人の判断には、きちんと敬意を払うべきだと思う。	採用	
+TCI	0.8	-1	Stick to the rules.	Rebelliousness	W1	定められた校則やルールには、最後まで忠実に従い続ける方だ。	採用	
+TCI	0.8	-1	Try to follow the rules.	Rebelliousness	W1	多少面倒に感じても、学校の決まりごとはきちんと守ろうと心がけている。	採用	
+TCI	0.8	1	Use swear words.	Rebelliousness	W1		不採用	悪態は反権威の本質から外れるため除外
+TCI	0.8	-1	Would never cheat on my taxes.	Rebelliousness	W1		不採用	H2(98)と重複・納税表現が生徒設定に不向き
+AB5C	0.84	1	Am full of ideas.	Ingenuity	W2		不採用	極性バランス・類似表現整理により除外
+AB5C	0.84	1	Am good at many things.	Ingenuity	W2		不採用	極性バランス・類似表現整理により除外
+AB5C	0.84	-1	Can't come up with new ideas.	Ingenuity	W2	学園祭の出し物や新しい企画をゼロから思いつくのは、あまり得意ではない。	採用	
+AB5C	0.84	1	Carry the conversation to a higher level.	Ingenuity	W2		不採用	極性バランス・類似表現整理により除外
+AB5C	0.84	1	Come up with bold plans.	Ingenuity	W2	周りがあっと驚くような、大胆で面白い企画やプランを思いつくのが得意だ。	採用	
+AB5C	0.84	-1	Do not have a good imagination.	Ingenuity	W2	常識の枠を超えるような、自由な想像力にはあまり自信がない。	採用	
+AB5C	0.84	-1	Have difficulty imagining things.	Ingenuity	W2	前例やお手本がないものを、頭の中で鮮明にイメージするのが苦手だ。	採用	
+AB5C	0.84	1	Have excellent ideas.	Ingenuity	W2		不採用	極性バランス・類似表現整理により除外
+AB5C	0.84	1	Quickly think up new ideas.	Ingenuity	W2	思わぬトラブルや課題が起きても、とっさに新しいアイデアや解決策をひらめける。	採用	
+JPI	0.84	1	Have a vivid imagination.	Ingenuity	W2		不採用	極性バランス・類似表現整理により除外
+JPI	0.84	1	Love to think up new ways of doing things.	Ingenuity	W2	今までのやり方にとらわれず、新しい工夫や面白い仕組みを考えるのが好きだ。	採用	
+JPI	0.84	-1	Will not probe deeply into a subject.	Ingenuity	W2		不採用	O2(124)と重複（O2側で採用）
+AB5C	0.67	-1	Am not as strict as I should be.	Rationality	W3	本来なら厳しく注意すべき場面でも、つい情が湧いて甘くなってしまう。	採用	
+AB5C	0.67	1	Believe in a logical answer for everything.	Rationality	W3	どんなトラブルや悩みごとにも、必ず筋道の通った合理的な答えがあると思う。	採用	
+AB5C	0.67	1	Believe in an eye for an eye.	Rationality	W3		不採用	報復主義寄りのため除外
+AB5C	0.67	-1	Believe that criminals should receive help rather than punishment	Rationality	W3	ルールを破った問題児であっても、厳しい罰を与える前に話を聞いて立ち直る手助けをすべきだと思う。	採用	
+AB5C	0.67	1	Come straight to the point.	Rationality	W3	感情論や遠回しな前置きは省いて、単刀直入に本題へ入る方だ。	採用	
+AB5C	0.67	1	Dislike imperfect work.	Rationality	W3		不採用	C1/C2と概念重複のため除外
+AB5C	0.67	-1	Do things in a half-way manner.	Rationality	W3		不採用	C2(勤勉さ)と概念重複のため除外
+AB5C	0.67	1	Do things in a logical order.	Rationality	W3		不採用	極性バランス・類似表現整理により除外
+AB5C	0.67	1	Get a head start on others.	Rationality	W3		不採用	C2(勤勉さ)と概念重複のため除外
+AB5C	0.67	1	Have no sympathy for criminals.	Rationality	W3		不採用	犯罪観寄りのため除外
+AB5C	0.67	-1	Let my attention wander off.	Rationality	W3		不採用	C2/C3と概念重複のため除外
+AB5C	0.67	-1	Let people pull my leg.	Rationality	W3		不採用	合理性との結びつきが弱いため除外
+AB5C	0.67	1	Reason logically.	Rationality	W3	迷ったときはノリや気分ではなく、事実と理屈に基づいて冷静に判断する。	採用	
+AB5C	0.67	-1	Sympathize with the homeless.	Rationality	W3	居場所を失ったり困ったりしている人を見ると、損得抜きで同情してしまう。	採用	
+VIA	0.78	0	Am an extremely loyal person.	Teamwork/Citizenship	W4		不採用	極性未定義(0)のため除外
+VIA	0.78	-1	Am not good at working with a group.	Teamwork/Citizenship	W4	クラスや部活で、みんなと足並みを揃えて作業を進めるのはあまり得意ではない。	採用	
+VIA	0.78	1	Don't miss group meetings or team practices.	Teamwork/Citizenship	W4	部活の集まりや合同練習には、休まず参加してみんなと歩調を合わせる。	採用	
+VIA	0.78	0	Don't talk badly to outsiders about my own group.	Teamwork/Citizenship	W4		不採用	極性未定義(0)のため除外
+VIA	0.78	-1	Don't think it's important to socialize with others.	Teamwork/Citizenship	W4		不採用	X2(社交性)と概念重複のため除外
+VIA	0.78	1	Enjoy being part of a group.	Teamwork/Citizenship	W4		不採用	X2(147)と重複・W4は協働行動へ特化
+VIA	0.78	1	Feel I must respect the decisions made by my group.	Teamwork/Citizenship	W4	自分の意見と少し違っても、部活やクラスで決まったことは尊重すべきだと思う。	採用	
+VIA	0.78	-1	Keep to myself.	Teamwork/Citizenship	W4		不採用	X2(社交性)と概念重複のため除外
+VIA	0.78	0	Lose respect for leaders if I disagree with them.	Teamwork/Citizenship	W4		不採用	極性未定義(0)のため除外
+VIA	0.78	0	Must try to maintain harmony within my group.	Teamwork/Citizenship	W4		不採用	極性未定義(0)のため除外
+VIA	0.78	-1	Prefer to do everything alone.	Teamwork/Citizenship	W4	誰かと分担したり頼ったりするより、最初から最後まで一人でやる方を好む。	採用	
+VIA	0.78	1	Support my teammates or fellow group members.	Teamwork/Citizenship	W4	同じ部活やグループの仲間が困っていたら、全力で手助けしようとする。	採用	
+VIA	0.78	-1	Work best when I am alone.	Teamwork/Citizenship	W4	みんなで一緒に動くときより、一人で作業しているときの方が一番実力を発揮できる。	採用	
+VIA	0.75	1	Am a brave person.	Bravery/Courage/Valor	W5		不採用	極性バランス・類似表現整理により除外
+VIA	0.75	-1	Avoid dealing with awkward situations.	Bravery/Courage/Valor	W5	気まずい空気や面倒な揉め事が起きそうな場面からは、できるだけ距離を置きたい。	採用	
+VIA	0.75	-1	Avoid dealing with uncomfortable emotions.	Bravery/Courage/Valor	W5		不採用	極性バランス・類似表現整理により除外
+VIA	0.75	1	Call for action while others talk.	Bravery/Courage/Valor	W5	周りが話し合ったり様子見を続けたりしているときでも、「まずは動こう」と自分から先陣を切る。	採用	
+VIA	0.75	1	Can face my fears.	Bravery/Courage/Valor	W5	怖さや不安を感じたとしても、逃げずに正面から向き合うことができる。	採用	
+VIA	0.75	-1	Do not stand up for my beliefs.	Bravery/Courage/Valor	W5	自分の信念や正しいと思うことのためでも、波風を立ててまで立ち上がることは少ない。	採用	
+VIA	0.75	1	Don't hesitate to express an unpopular opinion.	Bravery/Courage/Valor	W5	周りから反対されそうな意見であっても、大事だと思えばためらわず口にする。	採用	
+VIA	0.75	-1	Don't speak my mind freely when there might be negative results.	Bravery/Courage/Valor	W5	何か言って自分が損をしたり面倒になったりしそうなときは、本音を飲み込んで黙ってしまう。	採用	
+VIA	0.75	0	Have overcome pain and disappointment.	Bravery/Courage/Valor	W5		不採用	極性未定義(0)のため除外
+VIA	0.75	1	Have taken frequent stands in the face of strong opposition.	Bravery/Courage/Valor	W5		不採用	極性バランス・類似表現整理により除外
+VIA	0.75	1	Speak up in protest when I hear someone say mean things.	Bravery/Courage/Valor	W5		不採用	極性バランス・類似表現整理により除外
+VIA	0.78	1	Am good at helping people work well together.	Leadership	W6	メンバー同士の良さを引き出して、グループ全体をうまく協力させるのが得意だ。	採用	
+VIA	0.78	-1	Am not good at planning group activities.	Leadership	W6	学園行事や部活のイベントなど、大勢が関わる予定を計画して仕切るのは得意ではない。	採用	
+VIA	0.78	-1	Am not good at taking charge of a group.	Leadership	W6	自分が先頭に立ってグループを引っ張り、まとめ役を担うのは苦手だ。	採用	
+VIA	0.78	1	Am told that I am a strong but fair leader.	Leadership	W6	周りからは、頼りになって公平な部長・リーダー気質だと言われることがある。	採用	
+VIA	0.78	0	Believe that leaders should let everyone have a say in what the group does.	Leadership	W6		不採用	極性未定義(0)のため除外
+VIA	0.78	0	Believe that our human nature brings us together to work for common goals.	Leadership	W6		不採用	極性未定義(0)のため除外
+VIA	0.78	-1	Have difficulty getting others to work together.	Leadership	W6	考えの違うメンバー同士を取りまとめて、一緒に協力してもらうのに苦労しがちだ。	採用	
+VIA	0.78	0	Treat everyone the same.	Leadership	W6		不採用	極性未定義(0)のため除外
+VIA	0.78	1	Try to make my group members happy.	Leadership	W6		不採用	極性バランス・類似表現整理により除外
+VIA	0.78	1	Try to make sure everyone in a group feels included.	Leadership	W6	クラスや部活の中で誰も輪から外れないよう、みんなに居場所ができるよう気を配る。	採用	

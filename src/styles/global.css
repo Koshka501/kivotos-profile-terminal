@@ -1,0 +1,1254 @@
+:root {
+  /* カラーパレット（純黒不使用・無地ディープネイビー × 16bit RPGコマンドウィンドウ） */
+  --bg-base: #101B33;
+  --bg-window: #162447;
+  --bg-window-deep: #111D38;
+  --bg-subtle: #1C2E59;
+  --cyan-main: #38BDF8;
+  --cyan-deep: #0284C7;
+  --cyan-light: #7DD3FC;
+  --text-main: #F8FAFC;
+  --text-sub: #94A3B8;
+  --cta-yellow: #FFCE2B;
+  --cta-yellow-hover: #FFE066;
+  --cta-ink: #101B33;
+  --accent-striker: #FB7185;
+  --accent-striker-deep: #F43F5E;
+  --accent-mint: #34D399;
+  --accent-mint-deep: #059669;
+  --accent-special: #38BDF8;
+  --border-white: rgba(248, 250, 252, 0.78);
+  --border-cyan: #38BDF8;
+  --border-soft: rgba(56, 189, 248, 0.42);
+  --font-pixel: 'Silkscreen', 'DotGothic16', monospace;
+  --font-pixel-jp: 'DotGothic16', 'Silkscreen', sans-serif;
+  --font-gothic: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-main);
+  /* 無地の鮮やかなディープネイビー */
+  background-color: var(--bg-base);
+  font-family: var(--font-gothic);
+  font-weight: 500;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 数値・ドット系タイポグラフィ */
+.num {
+  font-family: var(--font-pixel);
+  font-variant-numeric: tabular-nums;
+}
+
+.pixel-text {
+  font-family: var(--font-pixel-jp);
+  letter-spacing: 0.04em;
+}
+
+.pixel-tag {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.1rem 0.42rem;
+  background: var(--cyan-deep);
+  color: var(--text-main);
+  border: 1px solid var(--cyan-main);
+  margin-right: 0.35rem;
+}
+
+.en-label {
+  font-family: var(--font-pixel);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan-main);
+}
+
+code {
+  font-family: var(--font-pixel);
+  font-size: 0.88em;
+  color: var(--cta-yellow);
+}
+
+/* ヘッダー（16bit RPG上部ステータスバー風） */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--bg-window-deep);
+  border-bottom: 3px solid var(--cyan-main);
+  box-shadow: 0 4px 0 rgba(8, 14, 28, 0.75);
+}
+
+.header-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0.7rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--cyan-deep);
+  color: var(--cta-yellow);
+  border: 2px solid var(--border-white);
+  box-shadow: inset 0 0 0 2px var(--bg-window-deep);
+  flex-shrink: 0;
+}
+
+.brand-mark > span {
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.brand-title {
+  font-family: var(--font-pixel);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--text-main);
+  text-shadow: 2px 2px 0 var(--cyan-deep);
+}
+
+.brand-sub {
+  font-family: var(--font-pixel-jp);
+  font-size: 0.74rem;
+  color: var(--cyan-main);
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.hud-status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: var(--accent-mint);
+  animation: retroBlink 1.8s steps(2, start) infinite;
+}
+
+@keyframes retroBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+/* ヘッダー4タブ（RPGコマンドタブ） */
+.nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.nav-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.44rem 0.9rem;
+  background: var(--bg-window);
+  color: var(--text-main);
+  text-decoration: none;
+  font-family: var(--font-pixel-jp);
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--border-soft);
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.nav-tab:hover {
+  border-color: var(--cta-yellow);
+  color: var(--cta-yellow);
+  background: var(--bg-subtle);
+}
+
+.nav-tab.is-active {
+  background: var(--cyan-deep);
+  border: 2px solid var(--cta-yellow);
+  color: var(--cta-yellow);
+  box-shadow: inset 0 0 0 2px var(--bg-window-deep);
+}
+
+/* メインコンテナ */
+.main-container {
+  flex: 1;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1.4rem 1rem 3rem;
+}
+
+/* 16bit RPG風 二重線コマンドウィンドウ */
+.ba-card {
+  background: var(--bg-window);
+  border: 2px solid var(--border-cyan);
+  box-shadow:
+    inset 0 0 0 3px var(--bg-base),
+    inset 0 0 0 5px var(--border-white),
+    6px 6px 0 rgba(8, 14, 28, 0.55);
+  padding: 1.45rem;
+  margin-bottom: 1.35rem;
+  position: relative;
+}
+
+.ba-card-cut {
+  border-color: var(--border-white);
+  box-shadow:
+    inset 0 0 0 3px var(--bg-base),
+    inset 0 0 0 5px var(--cyan-main),
+    6px 6px 0 rgba(8, 14, 28, 0.65);
+}
+
+/* 見出しバッジ（ドットフォント） */
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.22rem 0.78rem;
+  background: var(--cyan-deep);
+  color: var(--text-main);
+  border: 2px solid var(--cyan-main);
+  font-family: var(--font-pixel);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.75rem;
+}
+
+.section-badge.is-mint {
+  background: #065F46;
+  border-color: var(--accent-mint);
+  color: #ECFDF5;
+}
+
+.section-badge.is-striker {
+  background: #9F1239;
+  border-color: var(--accent-striker);
+  color: #FFF1F2;
+}
+
+.section-badge.is-deep {
+  background: var(--bg-subtle);
+  border-color: var(--border-white);
+  color: var(--cta-yellow);
+}
+
+.section-heading {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-pixel-jp);
+  font-size: 1.36rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+/* RPGコマンドボタン（▶カーソル演出） */
+.ba-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.72rem 1.35rem;
+  border: 2px solid var(--border-white);
+  font-family: var(--font-pixel-jp);
+  font-size: 0.96rem;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.12s ease, border-color 0.12s ease, color 0.12s ease, transform 0.08s ease;
+}
+
+.ba-btn:active {
+  transform: translate(2px, 2px);
+}
+
+.ba-btn-primary {
+  background: var(--cta-yellow);
+  color: var(--cta-ink);
+  border-color: #FFF7CC;
+  box-shadow: 4px 4px 0 rgba(8, 14, 28, 0.75);
+  font-weight: 700;
+}
+
+.ba-btn-primary:hover {
+  background: var(--cta-yellow-hover);
+}
+
+.ba-btn-cyan {
+  background: var(--cyan-deep);
+  color: var(--text-main);
+  border-color: var(--cyan-main);
+  box-shadow: 4px 4px 0 rgba(8, 14, 28, 0.65);
+}
+
+.ba-btn-cyan:hover {
+  background: var(--cyan-main);
+  color: var(--cta-ink);
+}
+
+.ba-btn-outline {
+  background: var(--bg-window-deep);
+  color: var(--text-main);
+  border-color: var(--border-soft);
+}
+
+.ba-btn-outline:hover {
+  border-color: var(--cta-yellow);
+  color: var(--cta-yellow);
+  background: var(--bg-subtle);
+}
+
+.ba-btn-danger-outline {
+  background: #2A1224;
+  color: #FECDD3;
+  border-color: var(--accent-striker);
+}
+
+.ba-btn-danger-outline:hover {
+  background: #4C1633;
+}
+
+.ba-btn-sm {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.84rem;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+/* 特殊アラート・接近注意枠（斜めハザードストライプ＋控えめ警告フレーム） */
+.hazard-banner {
+  position: relative;
+  overflow: hidden;
+  border: 2px solid var(--accent-striker-deep);
+  box-shadow:
+    inset 0 0 0 3px var(--bg-base),
+    inset 0 0 0 5px var(--accent-striker),
+    6px 6px 0 rgba(8, 14, 28, 0.6);
+  background: #26142A;
+  margin-bottom: 1.25rem;
+  animation: warnFramePulse 3.6s ease-in-out infinite;
+}
+
+@keyframes warnFramePulse {
+  0%, 100% {
+    border-color: var(--accent-striker-deep);
+  }
+  50% {
+    border-color: var(--cta-yellow);
+  }
+}
+
+.hazard-banner.is-notice {
+  border-color: var(--cyan-main);
+  box-shadow:
+    inset 0 0 0 3px var(--bg-base),
+    inset 0 0 0 5px var(--cta-yellow),
+    6px 6px 0 rgba(8, 14, 28, 0.6);
+  background: #132548;
+  animation: none;
+}
+
+.hazard-banner.is-care {
+  border-color: var(--accent-mint);
+  box-shadow:
+    inset 0 0 0 3px var(--bg-base),
+    inset 0 0 0 5px var(--accent-mint),
+    6px 6px 0 rgba(8, 14, 28, 0.6);
+  background: #102C34;
+  animation: none;
+}
+
+.hazard-stripe {
+  height: 11px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--accent-striker-deep),
+    var(--accent-striker-deep) 10px,
+    var(--cta-yellow) 10px,
+    var(--cta-yellow) 20px
+  );
+}
+
+.hazard-banner.is-notice .hazard-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--cyan-deep),
+    var(--cyan-deep) 10px,
+    var(--cyan-main) 10px,
+    var(--cyan-main) 20px
+  );
+}
+
+.hazard-banner.is-care .hazard-stripe {
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--accent-mint-deep),
+    var(--accent-mint-deep) 10px,
+    var(--accent-mint) 10px,
+    var(--accent-mint) 20px
+  );
+}
+
+.hazard-body {
+  padding: 1.05rem 1.25rem;
+}
+
+.hazard-code {
+  font-family: var(--font-pixel);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--cta-yellow);
+}
+
+.hazard-banner.is-notice .hazard-code {
+  color: var(--cyan-main);
+}
+
+.hazard-banner.is-care .hazard-code {
+  color: var(--accent-mint);
+}
+
+.hazard-title {
+  margin: 0.25rem 0 0.35rem;
+  font-family: var(--font-pixel-jp);
+  font-size: 1.12rem;
+}
+
+.hazard-dept {
+  font-size: 0.8rem;
+  color: var(--text-sub);
+  margin-bottom: 0.4rem;
+}
+
+/* トップ画面：タイトルバナー＆ブリーフィング */
+.title-banner {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--cyan-main);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1.1rem;
+}
+
+.title-banner-main {
+  font-family: var(--font-pixel);
+  font-size: clamp(1.65rem, 4.5vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--text-main);
+  text-shadow: 3px 3px 0 var(--cyan-deep);
+  line-height: 1.2;
+}
+
+.title-banner-acronym {
+  font-family: var(--font-pixel);
+  font-size: 0.74rem;
+  color: var(--cta-yellow);
+  letter-spacing: 0.08em;
+  margin-top: 0.35rem;
+}
+
+.title-banner-jp {
+  font-family: var(--font-pixel-jp);
+  font-size: 1.02rem;
+  color: var(--cyan-light);
+  margin-top: 0.3rem;
+}
+
+.briefing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.briefing-tile {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-soft);
+  padding: 0.85rem;
+}
+
+.briefing-tile-k {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  color: var(--cyan-main);
+  letter-spacing: 0.08em;
+}
+
+.briefing-tile-v {
+  font-family: var(--font-pixel-jp);
+  font-size: 1.02rem;
+  color: var(--text-main);
+  margin-top: 0.25rem;
+}
+
+.resume-box {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--cta-yellow);
+  padding: 0.9rem 1rem;
+  margin-bottom: 1.05rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+/* 設問画面：固定プログレスバー（RPGブロックゲージ風） */
+.sticky-progress {
+  position: sticky;
+  top: 70px;
+  z-index: 30;
+  background: var(--bg-window-deep);
+  border: 2px solid var(--cyan-main);
+  box-shadow: inset 0 0 0 2px var(--bg-base), 4px 4px 0 rgba(8, 14, 28, 0.7);
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-pixel-jp);
+  font-size: 0.88rem;
+  margin-bottom: 0.5rem;
+  color: var(--cta-yellow);
+}
+
+.progress-track {
+  height: 14px;
+  background: var(--bg-base);
+  border: 2px solid var(--border-white);
+  padding: 2px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--cyan-main) 0px,
+    var(--cyan-main) 10px,
+    var(--bg-base) 10px,
+    var(--bg-base) 12px
+  );
+  width: 0%;
+  transition: width 0.2s ease;
+}
+
+/* 設問カード（本文は読みやすいゴシック体） */
+.question-card {
+  background: var(--bg-window);
+  border: 2px solid var(--border-soft);
+  padding: 1.1rem 1.15rem;
+  margin-bottom: 0.9rem;
+  transition: border-color 0.15s ease;
+}
+
+.question-card:hover {
+  border-color: var(--cyan-main);
+}
+
+.question-card.is-unanswered-highlight {
+  border-color: var(--accent-striker-deep);
+  box-shadow: inset 0 0 0 2px var(--cta-yellow);
+}
+
+.question-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+
+.question-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 56px;
+  padding: 0.22rem 0.5rem;
+  background: var(--bg-window-deep);
+  color: var(--cta-yellow);
+  border: 2px solid var(--cyan-main);
+  font-family: var(--font-pixel);
+  font-size: 0.78rem;
+  flex-shrink: 0;
+}
+
+.question-text {
+  margin: 0;
+  font-family: var(--font-gothic);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.65;
+}
+
+/* 5段階評価ラジオ（RPGコマンド選択風） */
+.likert-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.likert-option {
+  position: relative;
+}
+
+.likert-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.likert-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 58px;
+  padding: 0.45rem 0.25rem;
+  border: 2px solid var(--border-soft);
+  background: var(--bg-window-deep);
+  cursor: pointer;
+  font-family: var(--font-gothic);
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--text-sub);
+  transition: all 0.12s ease;
+  user-select: none;
+}
+
+.likert-label:hover {
+  border-color: var(--cta-yellow);
+  color: var(--text-main);
+  background: var(--bg-subtle);
+}
+
+.likert-score {
+  font-family: var(--font-pixel);
+  font-size: 0.98rem;
+  color: var(--cyan-main);
+  margin-bottom: 0.15rem;
+}
+
+.likert-option input:checked + .likert-label {
+  background: var(--cyan-deep);
+  border-color: var(--cta-yellow);
+  color: var(--text-main);
+  box-shadow: inset 0 0 0 2px var(--bg-window-deep);
+}
+
+.likert-option input:checked + .likert-label .likert-score {
+  color: var(--cta-yellow);
+}
+
+.likert-option input:focus-visible + .likert-label {
+  outline: 2px solid var(--cta-yellow);
+  outline-offset: 2px;
+}
+
+.quiz-error-msg {
+  color: #FFE4E6;
+  background: #3B1228;
+  border: 2px solid var(--accent-striker-deep);
+  border-left: 6px solid var(--cta-yellow);
+  padding: 0.7rem 0.95rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+}
+
+/* 結果画面レイアウト */
+.result-hero-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.9rem;
+}
+
+.info-box {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-soft);
+  padding: 1rem 1.05rem;
+}
+
+.info-box-mint {
+  background: #0F2B31;
+  border-color: var(--accent-mint);
+}
+
+.info-box-label {
+  font-family: var(--font-pixel-jp);
+  font-size: 0.8rem;
+  color: var(--cyan-main);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.3rem;
+}
+
+.info-box-value {
+  font-family: var(--font-pixel-jp);
+  font-size: 1.18rem;
+  color: var(--text-main);
+}
+
+.rank-badge {
+  display: inline-block;
+  font-family: var(--font-pixel);
+  font-size: 0.78rem;
+  padding: 0.12rem 0.45rem;
+  background: var(--cta-yellow);
+  color: var(--cta-ink);
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
+.archetype-quote {
+  margin: 0.8rem 0;
+  padding: 0.8rem 1rem;
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-white);
+  border-left: 6px solid var(--cta-yellow);
+  font-family: var(--font-gothic);
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+/* 性格類似生徒：候補1・2コマンドタブ */
+.candidate-tabs {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.95rem;
+}
+
+.candidate-tab {
+  flex: 1;
+  padding: 0.7rem 0.95rem;
+  background: var(--bg-window-deep);
+  color: var(--text-main);
+  border: 2px solid var(--border-soft);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-pixel-jp);
+  transition: all 0.12s ease;
+}
+
+.candidate-tab:hover {
+  border-color: var(--cta-yellow);
+}
+
+.candidate-tab.is-active {
+  background: var(--cyan-deep);
+  border-color: var(--cta-yellow);
+  color: var(--text-main);
+  box-shadow: inset 0 0 0 2px var(--bg-window-deep);
+}
+
+.candidate-tab-sub {
+  font-family: var(--font-pixel);
+  font-size: 0.72rem;
+  color: var(--cyan-light);
+}
+
+.candidate-tab.is-active .candidate-tab-sub {
+  color: var(--cta-yellow);
+}
+
+.candidate-tab-name {
+  font-size: 1.04rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 0.15rem;
+}
+
+/* レーダーチャート2列グリッド */
+.radar-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0.9rem 0;
+}
+
+.radar-card {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-soft);
+  padding: 0.8rem;
+}
+
+.radar-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.radar-title {
+  font-family: var(--font-pixel-jp);
+  font-size: 0.84rem;
+  color: var(--text-main);
+}
+
+.radar-legend {
+  display: flex;
+  gap: 0.65rem;
+  font-size: 0.74rem;
+  color: var(--text-sub);
+  font-weight: 700;
+}
+
+.radar-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+}
+
+.radar-legend-item i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+}
+
+.radar-legend-item i.dashed {
+  border: 2px dashed;
+}
+
+.radar-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 一致軸・衝突軸チップ */
+.chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.65rem 0;
+}
+
+.axis-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: var(--bg-subtle);
+  color: var(--cyan-light);
+  border: 1.5px solid var(--cyan-main);
+}
+
+.axis-chip.is-mint {
+  background: #0F2F2E;
+  color: #A7F3D0;
+  border-color: var(--accent-mint);
+}
+
+.axis-chip.is-warn {
+  background: #3B1427;
+  color: #FECDD3;
+  border-color: var(--accent-striker);
+}
+
+/* 推定生徒仕様カード（ステータスバッジ） */
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 0.95rem;
+}
+
+.spec-pill {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-white);
+  box-shadow: inset 0 0 0 2px var(--bg-base);
+  padding: 0.85rem 0.7rem;
+  text-align: center;
+}
+
+.spec-pill-label {
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  color: var(--text-sub);
+  letter-spacing: 0.08em;
+}
+
+.spec-pill-val {
+  margin-top: 0.3rem;
+  font-family: var(--font-pixel);
+  font-size: 1.06rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
+.badge-striker {
+  color: var(--accent-striker);
+}
+
+.badge-special {
+  color: var(--cyan-main);
+}
+
+.role-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* レトロRPG HP/MPバー風 ブロックゲージ（リスク指標・24尺度・連携率共通） */
+.risk-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.risk-card {
+  background: var(--bg-window-deep);
+  border: 2px solid var(--border-soft);
+  padding: 0.9rem 0.95rem;
+}
+
+.risk-card.is-max {
+  border-color: var(--accent-striker-deep);
+  box-shadow: inset 0 0 0 2px var(--cta-yellow);
+  background: #28142B;
+}
+
+.risk-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.risk-name {
+  font-family: var(--font-pixel-jp);
+  font-size: 0.92rem;
+}
+
+.risk-tag {
+  font-family: var(--font-pixel);
+  font-size: 0.72rem;
+  padding: 0.14rem 0.45rem;
+  background: var(--bg-subtle);
+  color: var(--cyan-light);
+  border: 1px solid var(--cyan-main);
+}
+
+.risk-card.is-max .risk-tag {
+  background: var(--accent-striker-deep);
+  border-color: var(--cta-yellow);
+  color: var(--text-main);
+}
+
+.gauge-track {
+  height: 14px;
+  background: var(--bg-base);
+  border: 2px solid var(--border-white);
+  padding: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.gauge-bar {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--cyan-main) 0px,
+    var(--cyan-main) 8px,
+    var(--bg-base) 8px,
+    var(--bg-base) 10px
+  );
+}
+
+.gauge-bar.is-mint {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-mint) 0px,
+    var(--accent-mint) 8px,
+    var(--bg-base) 8px,
+    var(--bg-base) 10px
+  );
+}
+
+.risk-card.is-max .gauge-bar {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent-striker) 0px,
+    var(--accent-striker) 8px,
+    var(--bg-base) 8px,
+    var(--bg-base) 10px
+  );
+}
+
+.risk-comment {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-sub);
+}
+
+/* 24尺度折りたたみ */
+details.scales-accordion {
+  border: 2px solid var(--border-cyan);
+  background: var(--bg-window-deep);
+  padding: 0.85rem 1rem;
+  margin-top: 1rem;
+}
+
+details.scales-accordion summary {
+  cursor: pointer;
+  font-family: var(--font-pixel-jp);
+  font-size: 0.96rem;
+  color: var(--cta-yellow);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+details.scales-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.tech-footnote {
+  margin: 0.75rem 0 0;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border-soft);
+  font-size: 0.76rem;
+  color: var(--text-sub);
+}
+
+.scale-rows {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1.1rem;
+  margin-top: 0.95rem;
+}
+
+.scale-row-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.scale-poles {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.71rem;
+  color: var(--text-sub);
+  margin-top: 0.15rem;
+}
+
+/* 識別コード・SNSボックス */
+.code-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  background: var(--bg-window-deep);
+  border: 2px dashed var(--cyan-main);
+  padding: 0.85rem 0.95rem;
+}
+
+.code-value {
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  color: var(--cta-yellow);
+  word-break: break-all;
+  flex: 1;
+}
+
+.sns-preview {
+  width: 100%;
+  min-height: 162px;
+  padding: 0.85rem;
+  border: 2px solid var(--border-soft);
+  background: var(--bg-window-deep);
+  color: var(--text-main);
+  font-family: var(--font-gothic);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  resize: vertical;
+  margin-bottom: 0.8rem;
+}
+
+/* フォーム（小隊照合） */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 0.95rem;
+}
+
+.field-label {
+  display: block;
+  font-family: var(--font-pixel-jp);
+  font-size: 0.86rem;
+  margin-bottom: 0.35rem;
+  color: var(--cyan-light);
+}
+
+.text-input {
+  width: 100%;
+  padding: 0.68rem 0.8rem;
+  border: 2px solid var(--border-cyan);
+  font-family: var(--font-pixel);
+  font-size: 0.86rem;
+  color: var(--cta-yellow);
+  background: var(--bg-window-deep);
+}
+
+.text-input::placeholder {
+  color: rgba(148, 163, 184, 0.55);
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: var(--cta-yellow);
+}
+
+.synergy-meter {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  margin: 0.35rem 0 0.65rem;
+}
+
+.synergy-number {
+  font-family: var(--font-pixel);
+  font-size: 2.3rem;
+  color: var(--cta-yellow);
+  line-height: 1;
+}
+
+/* フッター */
+.site-footer {
+  border-top: 3px solid var(--cyan-main);
+  background: var(--bg-window-deep);
+  padding: 1.1rem 1rem;
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-sub);
+}
+
+.footer-title {
+  font-family: var(--font-pixel);
+  font-size: 0.74rem;
+  color: var(--cyan-main);
+  margin-bottom: 0.3rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.muted {
+  color: var(--text-sub);
+  font-size: 0.88rem;
+}
+
+.copy-toast {
+  font-family: var(--font-pixel-jp);
+  font-size: 0.84rem;
+  color: var(--accent-mint);
+}
+
+/* レスポンシブ（スマホ最優先） */
+@media (max-width: 760px) {
+  .briefing-grid,
+  .result-hero-grid,
+  .radar-grid,
+  .risk-list,
+  .scale-rows,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sticky-progress {
+    top: 108px;
+  }
+
+  .likert-label {
+    min-height: 58px;
+    font-size: 0.66rem;
+    padding: 0.35rem 0.15rem;
+  }
+
+  .nav-tabs {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-tab {
+    flex: 1;
+    padding: 0.42rem 0.4rem;
+    font-size: 0.8rem;
+  }
+}

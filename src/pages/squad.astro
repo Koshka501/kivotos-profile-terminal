@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="小隊照合（2名比較）" activeTab="squad">
+  <section class="ba-card ba-card-cut">
+    <div class="section-badge"><span>SQUAD LINK // 2-UNIT COMPARE</span></div>
+    <h1 class="section-heading">小隊照合モード（2名プロファイル比較）</h1>
+    <p class="muted" style="margin-top: 0;">
+      2名分の「被検者識別コード（<code>KVT1-...</code>）」を入力すると、<strong>HEX-6（基礎気質プロファイル）</strong>と<strong>VEC-6（学園行動プロファイル）</strong>の重ね六角チャート、小隊連携率、指揮バランス、共鳴軸・対照軸トップ3をローカル計算で照合します。
+    </p>
+
+    <div class="form-grid">
+      <div>
+        <label class="field-label" for="input-code-a">生徒A（あなた／1人目）の識別コード</label>
+        <input
+          type="text"
+          id="input-code-a"
+          class="text-input"
+          placeholder="KVT1-..."
+          autocomplete="off"
+        />
+        <div style="margin-top:0.5rem;" class="btn-row">
+          <button type="button" id="btn-fill-my-code" class="ba-btn ba-btn-outline ba-btn-sm">
+            <span>▶ 自分の直近コードを入力</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <label class="field-label" for="input-code-b">生徒B（相手／2人目）の識別コード</label>
+        <input
+          type="text"
+          id="input-code-b"
+          class="text-input"
+          placeholder="KVT1-..."
+          autocomplete="off"
+        />
+        <div style="margin-top:0.5rem;" class="btn-row">
+          <button type="button" id="btn-fill-sample-b" class="ba-btn ba-btn-outline ba-btn-sm">
+            <span>▶ 検証用ダミー生徒コードを入力</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="squad-error" class="quiz-error-msg hidden" role="alert"></div>
+
+    <div class="btn-row">
+      <button type="button" id="btn-compare-squad" class="ba-btn ba-btn-primary">
+        <span>▶ 2名のプロファイルを照合する</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="squad-result-section" class="hidden" aria-live="polite"></section>
+
+  <script>
+    import '../scripts/squadApp';
+  </script>
+</BaseLayout>

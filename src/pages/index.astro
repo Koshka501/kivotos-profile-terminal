@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="行動プロファイル診断" activeTab="diagnosis">
+  <!-- ① トップ画面（実施要領） -->
+  <section id="view-briefing">
+    <div class="ba-card ba-card-cut">
+      <div class="section-badge"><span>SYSTEM BOOT // GDD-PROJECT</span></div>
+
+      <div class="title-banner">
+        <div class="title-banner-main">S.C.H.A.L.E.</div>
+        <div class="title-banner-acronym">
+          Student Compatibility Habit &amp; Aptitude Link Emulator
+        </div>
+        <div class="title-banner-jp">
+          生徒適性リンク・エミュレーター（キヴォトス合同演習向け・行動プロファイル照合ソフト）
+        </div>
+      </div>
+
+      <div class="info-box" style="margin: 0.85rem 0 1rem;">
+        <div class="info-box-label">内容紹介</div>
+        <p style="margin: 0.3rem 0 0; font-size: 0.9rem;">
+          モモイ「せっかくなら遊んで楽しいレトロRPG風にして、テンポよく答えられるプレイフィールにしたい！」<br />
+          ユウカ「部費を通す実用ソフトなら、ノリや主観だけの心理テストは却下。統計的な再現性を確保するなら全144問・24軸の計測は絶対に譲れないわ。」<br />
+          アリス「それなら、軸はそのままに108問まで削りましょう！　下位尺度αが0.80以上になるので有意性は担保されます！」
+        </p>
+        <p style="margin: 0.55rem 0 0; font-size: 0.9rem;">
+          こうした議論の末に完成したのが、9ステップ分割＋自動セーブの軽快な操作感と、日常の言動からHEX-6（基礎気質）・VEC-6（学園行動）を緻密に算出する波形照合が同居した本ソフトになります（文・才羽ミドリ）
+        </p>
+      </div>
+
+      <div class="briefing-grid">
+        <div class="briefing-tile">
+          <div class="briefing-tile-k">QUEST VOLUME</div>
+          <div class="briefing-tile-v num">全108問 / 9ステップ</div>
+        </div>
+        <div class="briefing-tile">
+          <div class="briefing-tile-k">PROFILE ENGINE</div>
+          <div class="briefing-tile-v">HEX-6（基礎気質）＋ VEC-6（学園行動）</div>
+        </div>
+        <div class="briefing-tile">
+          <div class="briefing-tile-k">SAVE MODE</div>
+          <div class="briefing-tile-v">ローカル完結・自動セーブ</div>
+        </div>
+      </div>
+
+      <div id="resume-box" class="resume-box hidden">
+        <div>
+          <div class="en-label">SAVE DATA FOUND</div>
+          <div id="resume-text" style="font-weight: 700; font-size: 0.92rem;"></div>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="btn-resume" class="ba-btn ba-btn-cyan ba-btn-sm">
+            <span>▶ つづきから</span>
+          </button>
+          <button type="button" id="btn-show-last-result" class="ba-btn ba-btn-outline ba-btn-sm hidden">
+            <span>▶ 前回の結果をみる</span>
+          </button>
+          <button type="button" id="btn-reset-top" class="ba-btn ba-btn-danger-outline ba-btn-sm">
+            <span>セーブをけす</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" id="btn-start" class="ba-btn ba-btn-primary">
+          <span>▶ 診断をはじめる</span>
+        </button>
+      </div>
+
+      <p class="muted" style="margin: 0.95rem 0 0; font-size: 0.8rem;">
+        ※ 回答は自動的にブラウザ（localStorage）へ一時保存され、外部へは送信されません。所要時間の目安は5〜8分です。
+      </p>
+    </div>
+  </section>
+
+  <!-- ② 設問画面 -->
+  <section id="view-quiz" class="hidden" aria-live="polite">
+    <div class="sticky-progress">
+      <div class="progress-meta">
+        <span id="progress-step-label" class="num">STEP 1 / 9</span>
+        <span id="progress-count-label" class="num">回答済み 0 / 108 問（0%）</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-aria">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div id="quiz-error" class="quiz-error-msg hidden" role="alert"></div>
+
+    <div id="question-list"></div>
+
+    <div class="ba-card" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.7rem; align-items: center;">
+      <div class="btn-row">
+        <button type="button" id="btn-prev-page" class="ba-btn ba-btn-outline">
+          <span>◀ まえのページへ</span>
+        </button>
+        <button type="button" id="btn-back-briefing" class="ba-btn ba-btn-outline ba-btn-sm">
+          <span>タイトルへもどる</span>
+        </button>
+      </div>
+      <button type="button" id="btn-next-page" class="ba-btn ba-btn-primary">
+        <span id="btn-next-label">▶ つぎのステップへ（2 / 9）</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ③ 診断結果画面 -->
+  <section id="view-result" class="hidden" aria-live="polite">
+    <div id="result-root"></div>
+  </section>
+
+  <script>
+    import '../scripts/diagnosisApp';
+  </script>
+</BaseLayout>

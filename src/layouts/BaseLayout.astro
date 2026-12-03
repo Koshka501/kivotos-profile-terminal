@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  activeTab: 'diagnosis' | 'squad' | 'disclaimer' | 'contact';
+}
+
+const { title, activeTab } = Astro.props;
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="S.C.H.A.L.E. 生徒適性リンク・エミュレーター（ゲーム開発部制作／ヴェリタス協力／シャーレ監修・ブルーアーカイブ非公式診断ソフト）"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Noto+Sans+JP:wght@500;700&family=Silkscreen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>{title} | S.C.H.A.L.E. 生徒適性リンク・エミュレーター</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="header-inner">
+          <a href="/" class="brand-link">
+            <div class="brand-mark" aria-hidden="true"><span>SC</span></div>
+            <div class="brand-text">
+              <span class="brand-title">S.C.H.A.L.E.</span>
+              <span class="brand-sub">
+                <i class="hud-status-dot" aria-hidden="true"></i>
+                生徒適性リンク・エミュレーター // GDD BUILD v1.0
+              </span>
+            </div>
+          </a>
+
+          <nav class="nav-tabs" aria-label="メインメニュー">
+            <a href="/" class={`nav-tab ${activeTab === 'diagnosis' ? 'is-active' : ''}`}>
+              <span>{activeTab === 'diagnosis' ? '▶ ' : ''}診断</span>
+            </a>
+            <a href="/squad" class={`nav-tab ${activeTab === 'squad' ? 'is-active' : ''}`}>
+              <span>{activeTab === 'squad' ? '▶ ' : ''}小隊照合</span>
+            </a>
+            <a href="/disclaimer" class={`nav-tab ${activeTab === 'disclaimer' ? 'is-active' : ''}`}>
+              <span>{activeTab === 'disclaimer' ? '▶ ' : ''}免責事項</span>
+            </a>
+            <a href="/contact" class={`nav-tab ${activeTab === 'contact' ? 'is-active' : ''}`}>
+              <span>{activeTab === 'contact' ? '▶ ' : ''}問い合わせ</span>
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main-container">
+        <slot />
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-title">
+          S.C.H.A.L.E. — Student Compatibility Habit &amp; Aptitude Link Emulator
+        </div>
+        <div>
+          ミレニアム・ゲーム開発部制作（データ協力：ヴェリタス／監修：シャーレ）設定の非公式二次創作Webアプリ
+        </div>
+        <div>
+          回答・スコア・識別コードはブラウザ内ローカル処理のみで完結し、外部サーバーへ送信されません。
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
